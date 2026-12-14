@@ -8,13 +8,13 @@
   const menuToggle = document.querySelector(".menu-toggle");
   const siteNavigation = document.querySelector(".site-nav");
   const fallbackRelease = {
-    version: "v1.4.2",
-    file: "lampaua-release-v1.4.2.apk",
-    size: 60553422,
-    publishedAt: "2026-11-27",
-    digest: "0efcd36a72a3bc06e8c311bc516faa480e40703cc2f56b6d2382835fb71837b3",
-    releaseUrl: `https://github.com/${repository}/releases/tag/v1.4.2`,
-    downloadUrl: `https://github.com/${repository}/releases/download/v1.4.2/lampaua-release-v1.4.2.apk`,
+    version: "v1.4.3",
+    file: "lampaua-release-v1.4.3.apk",
+    size: 60572435,
+    publishedAt: "2026-12-14",
+    digest: "3db1b2cb1a8ae8faade098d7b91c22a06d277156b6aaab0c51bb52c1902a5642",
+    releaseUrl: `https://github.com/${repository}/releases/tag/v1.4.3`,
+    downloadUrl: `https://github.com/${repository}/releases/download/v1.4.3/lampaua-release-v1.4.3.apk`,
   };
 
   const setMenuOpen = (open) => {
