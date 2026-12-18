@@ -16,7 +16,7 @@ https://hlushok.github.io/lampaua-app/
 
 Актуальний APK доступний у розділі Releases:
 
-[lampaua-release-v1.4.3.apk](https://github.com/Hlushok/lampaua-app/releases/download/v1.4.3/lampaua-release-v1.4.3.apk)
+[lampaua-release-v1.4.4.apk](https://github.com/Hlushok/lampaua-app/releases/download/v1.4.4/lampaua-release-v1.4.4.apk)
 
 APK універсальний і містить архітектури:
 
